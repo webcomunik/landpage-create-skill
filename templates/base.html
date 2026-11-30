@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[TÍTULO DA PÁGINA]</title>
+<meta name="description" content="[DESCRIÇÃO DE 150 CARACTERES]">
+<style>
+  :root { --primary: #2563eb; --text: #111827; --muted: #6b7280; --bg: #ffffff; --soft: #f3f4f6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 64px 0; }
+  h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 16px; }
+  h2 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); margin-bottom: 16px; }
+  p.lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 24px; }
+  .btn { display: inline-block; background: var(--primary); color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 0; cursor: pointer; }
+  .btn:hover { opacity: .92; }
+  .hero { text-align: center; background: var(--soft); }
+  .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .placeholder { background: #fef3c7; border: 1px dashed #d97706; padding: 8px 12px; border-radius: 6px; font-size: .9rem; }
+  .faq details { border-bottom: 1px solid #e5e7eb; padding: 16px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .consent { font-size: .85rem; color: var(--muted); display: flex; gap: 8px; align-items: flex-start; margin-top: 12px; }
+  footer { padding: 32px 0; font-size: .85rem; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>[PROMESSA PRINCIPAL EM UMA FRASE]</h1>
+    <p class="lead">[SUBTÍTULO: como, para quem e em quanto tempo]</p>
+    <a class="btn" href="#captura">[CTA PRINCIPAL]</a>
+  </div>
+</section>
+
+<!-- 2. PROBLEMA -->
+<section>
+  <div class="container">
+    <h2>[A DOR DO PÚBLICO EM SUAS PALAVRAS]</h2>
+    <div class="grid">
+      <div class="card"><strong>[Dor 1]</strong><p>[Detalhe]</p></div>
+      <div class="card"><strong>[Dor 2]</strong><p>[Detalhe]</p></div>
+      <div class="card"><strong>[Dor 3]</strong><p>[Detalhe]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SOLUÇÃO / DEMONSTRAÇÃO -->
+<section>
+  <div class="container">
+    <h2>[COMO O PRODUTO RESOLVE]</h2>
+    <p class="lead">[Explicação curta com benefício concreto]</p>
+    <div class="placeholder">[DEMONSTRAÇÃO: inserir GIF, screenshot ou vídeo]</div>
+  </div>
+</section>
+
+<!-- 4. PROVA SOCIAL -->
+<section style="background: var(--soft);">
+  <div class="container">
+    <h2>[PROVA SOCIAL]</h2>
+    <div class="grid">
+      <div class="card"><p>"[DEPOIMENTO REAL]"</p><small>— [Nome, cargo, empresa]</small></div>
+      <div class="card placeholder">[PROVA SOCIAL: inserir depoimento real]</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CAPTURA -->
+<section id="captura">
+  <div class="container" style="max-width: 520px;">
+    <h2>[TÍTULO DO FORMULÁRIO]</h2>
+    <form action="[WEBHOOK_OU_URL_DO_CRM]" method="POST">
+      <p style="margin-bottom:12px;"><input type="text" name="nome" placeholder="Seu nome" required style="width:100%;padding:12px;border:1px solid #d1d5db;border-radius:8px;"></p>
+      <p style="margin-bottom:12px;"><input type="email" name="email" placeholder="Seu melhor e-mail" required style="width:100%;padding:12px;border:1px solid #d1d5db;border-radius:8px;"></p>
+      <input type="hidden" name="utm_source" id="utm_source">
+      <button class="btn" type="submit" style="width:100%;">[CTA DO FORMULÁRIO]</button>
+      <label class="consent">
+        <input type="checkbox" required>
+        <span>Concordo em receber comunicações e li a <a href="[LINK_POLITICA_PRIVACIDADE]">política de privacidade</a>, conforme a LGPD.</span>
+      </label>
+    </form>
+  </div>
+</section>
+
+<!-- 6. FAQ -->
+<section>
+  <div class="container faq">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>[Objeção 1]</summary><p>[Resposta]</p></details>
+    <details><summary>[Objeção 2]</summary><p>[Resposta]</p></details>
+    <details><summary>[Objeção 3]</summary><p>[Resposta]</p></details>
+  </div>
+</section>
+
+<!-- 7. CTA FINAL -->
+<section style="text-align:center; background: var(--primary); color: #fff;">
+  <div class="container">
+    <h2>[RESUMO DO BENEFÍCIO]</h2>
+    <a class="btn" href="#captura" style="background:#fff;color:var(--primary);">[CTA FINAL]</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>[Nome da empresa] · CNPJ [inserir] · <a href="[LINK_POLITICA_PRIVACIDADE]">Privacidade</a></p>
+  </div>
+</footer>
+
+<script>
+  // Preenche UTMs para rastreamento de origem do lead
+  const params = new URLSearchParams(window.location.search);
+  const utm = document.getElementById('utm_source');
+  if (utm) utm.value = params.get('utm_source') || '';
+</script>
+</body>
+</html>

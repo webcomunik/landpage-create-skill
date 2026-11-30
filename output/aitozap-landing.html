@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes de IA para WhatsApp que atendem 24h | Proposta de demonstração</title>
+<meta name="description" content="Coloque agentes de IA no WhatsApp da sua empresa. Respondem com base nos seus documentos, marcam horários e geram Pix. Comece com conta grátis.">
+<style>
+  :root { --primary:#16a34a; --dark:#0f172a; --text:#1e293b; --muted:#64748b; --soft:#f1f5f9; --line:#e2e8f0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--text); line-height:1.6; background:#fff; }
+  .container { max-width:1080px; margin:0 auto; padding:0 20px; }
+  section { padding:64px 0; }
+  h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.12; margin-bottom:16px; color:var(--dark); }
+  h2 { font-size:clamp(1.5rem,3.5vw,2.2rem); margin-bottom:12px; color:var(--dark); }
+  .lead { font-size:1.1rem; color:var(--muted); margin-bottom:24px; }
+  .btn { display:inline-block; background:var(--primary); color:#fff; padding:14px 26px; border-radius:8px; text-decoration:none; font-weight:600; border:0; cursor:pointer; font-size:1rem; }
+  .btn.ghost { background:transparent; color:var(--primary); border:1px solid var(--primary); }
+  .hero { background:linear-gradient(180deg,#f0fdf4,#fff); text-align:center; }
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; }
+  .card h3 { font-size:1.05rem; margin-bottom:8px; color:var(--dark); }
+  .placeholder { background:#fef3c7; border:1px dashed #d97706; padding:12px; border-radius:8px; font-size:.9rem; color:#92400e; }
+  .plan { position:relative; }
+  .plan .price { font-size:2rem; font-weight:700; color:var(--dark); margin:8px 0; }
+  .plan ul { list-style:none; margin:12px 0 20px; font-size:.95rem; }
+  .plan li { padding:4px 0; }
+  .plan li::before { content:"✓ "; color:var(--primary); }
+  .badge { position:absolute; top:-12px; left:24px; background:var(--primary); color:#fff; font-size:.75rem; padding:4px 10px; border-radius:99px; }
+  .soft { background:var(--soft); }
+  .field { width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:10px; font-size:1rem; }
+  .consent { font-size:.85rem; color:var(--muted); display:flex; gap:8px; align-items:flex-start; margin-top:10px; }
+  .calc-out { font-size:1.4rem; font-weight:700; color:var(--primary); }
+  .faq details { border-bottom:1px solid var(--line); padding:14px 0; }
+  .faq summary { cursor:pointer; font-weight:600; color:var(--dark); }
+  footer { padding:32px 0; font-size:.85rem; color:var(--muted); text-align:center; }
+</style>
+</head>
+<body>
+
+<!-- 1. HERO: freemium (criar conta grátis) -->
+<section class="hero">
+  <div class="container">
+    <h1>Seu WhatsApp responde clientes até depois do expediente</h1>
+    <p class="lead">Agentes de IA no número da sua empresa. Eles respondem com base nos seus documentos, marcam horários e geram Pix, sem ninguém da equipe digitar.</p>
+    <a class="btn" href="#captura">Criar conta grátis</a>
+    <p class="lead" style="margin-top:12px;font-size:.95rem;">Conexão pela API oficial do WhatsApp Business. Sem fidelidade.</p>
+  </div>
+</section>
+
+<!-- 2. PROBLEMA -->
+<section>
+  <div class="container">
+    <h2>Cliente que chama às 23h costuma ir para o concorrente</h2>
+    <p class="lead">Menu de robô irrita, e equipe pequena não dá conta de todas as mensagens.</p>
+    <div class="grid">
+      <div class="card"><h3>Mensagens sem resposta</h3><p>Pedidos de orçamento e dúvidas chegam fora do horário e esfriam em horas.</p></div>
+      <div class="card"><h3>Agenda desorganizada</h3><p>Horários marcados por conversa geram conflito, falta e remarcação manual.</p></div>
+      <div class="card"><h3>Atendimento que não escala</h3><p>Cada novo atendente custa salário, encargos e treinamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. COMO FUNCIONA -->
+<section class="soft">
+  <div class="container">
+    <h2>Como funciona</h2>
+    <p class="lead">Três passos para o primeiro agente responder no seu número.</p>
+    <div class="grid">
+      <div class="card"><h3>1. Crie a conta grátis</h3><p>Cadastro rápido, sem cartão para começar.</p></div>
+      <div class="card"><h3>2. Envie seus documentos</h3><p>Manuais, tabelas de preço e regras de frete. O agente responde só com o que está neles.</p></div>
+      <div class="card"><h3>3. Conecte o WhatsApp</h3><p>Pela API oficial da Meta ou por QR Code como alternativa.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CASOS DE USO -->
+<section>
+  <div class="container">
+    <h2>O que o agente faz sozinho</h2>
+    <div class="grid">
+      <div class="card"><h3>Agenda e lembrete</h3><p>Consulta horários livres, marca, remarca e cancela. O cliente recebe lembrete automático antes do horário.</p></div>
+      <div class="card"><h3>Áudio vira texto</h3><p>Transcreve áudios de até 3 minutos e responde por escrito.</p></div>
+      <div class="card"><h3>Pix na conversa</h3><p>Gera a cobrança, confirma o pagamento e reserva o horário.</p></div>
+      <div class="card"><h3>Transferência humana</h3><p>Quando o cliente pede uma pessoa, a IA pausa e a conversa sobe para o topo do CRM.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CALCULADORA (isca de lead / qualificação) -->
+<section class="soft" id="calculadora">
+  <div class="container" style="max-width:720px;">
+    <h2>Quanto custa responder todo mundo?</h2>
+    <p class="lead">Arraste para o número de conversas que chegam por dia no seu WhatsApp.</p>
+    <label for="conv"><strong id="conv-label">30 conversas por dia</strong></label>
+    <input id="conv" type="range" min="10" max="400" value="30" style="width:100%;margin:12px 0 24px;">
+    <div class="grid">
+      <div class="card"><p>Custo estimado da equipe</p><p class="calc-out" id="cost-team">R$ 0</p></div>
+      <div class="card"><p>Plano indicado</p><p class="calc-out" id="plan-rec">Starter</p></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:12px;">Cálculo: 1 atendente a cada 800 conversas por mês, com custo de R$ 3.200 com encargos. Valores de referência, não garantia.</p>
+    <a class="btn" href="#captura" style="margin-top:20px;">Ver meu plano</a>
+  </div>
+</section>
+
+<!-- 6. PLANOS (preços conferidos na página de origem em 29/11/2026) -->
+<section id="planos">
+  <div class="container">
+    <h2>Escolha pelo tamanho do seu atendimento</h2>
+    <p class="lead">Sem fidelidade no mensal. No anual, cada mensalidade sai 20% mais barata.</p>
+    <div class="grid">
+      <div class="card plan">
+        <h3>Starter</h3>
+        <p class="lead" style="font-size:.95rem;margin:0;">Autônomos, consultórios e pequenas operações.</p>
+        <div class="price">R$ 149<small style="font-size:.9rem;font-weight:400;">/mês</small></div>
+        <ul>
+          <li>1 agente de IA</li>
+          <li>1.800 mensagens por mês</li>
+          <li>Agenda com lembrete automático</li>
+          <li>Histórico de 30 dias</li>
+        </ul>
+        <a class="btn ghost" href="#captura" style="width:100%;text-align:center;">Criar conta</a>
+      </div>
+      <div class="card plan" style="border:2px solid var(--primary);">
+        <span class="badge">Mais escolhido</span>
+        <h3>Pro Multi-Agentes</h3>
+        <p class="lead" style="font-size:.95rem;margin:0;">Vendas e suporte atendendo ao mesmo tempo.</p>
+        <div class="price">R$ 349<small style="font-size:.9rem;font-weight:400;">/mês</small></div>
+        <ul>
+          <li>3 agentes (vendas, suporte, cobrança)</li>
+          <li>4.400 mensagens por mês</li>
+          <li>Construtor visual de fluxos</li>
+          <li>CRM com classificação de clientes</li>
+          <li>Pix dinâmico e agendamentos</li>
+        </ul>
+        <a class="btn" href="#captura" style="width:100%;text-align:center;">Criar conta</a>
+      </div>
+      <div class="card plan">
+        <h3>Scale & Enterprise</h3>
+        <p class="lead" style="font-size:.95rem;margin:0;">Operações grandes, franquias e agências.</p>
+        <div class="price">R$ 899<small style="font-size:.9rem;font-weight:400;">/mês</small></div>
+        <ul>
+          <li>10 agentes com departamentos próprios</li>
+          <li>11.000 mensagens por mês</li>
+          <li>Múltiplos números de WhatsApp</li>
+          <li>SLA de 99,9% e gerente de conta</li>
+        </ul>
+        <a class="btn ghost" href="#captura" style="width:100%;text-align:center;">Falar com a equipe</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PROVA SOCIAL (placeholders: não há depoimentos verificados na página de origem) -->
+<section class="soft">
+  <div class="container">
+    <h2>Quem já usa</h2>
+    <div class="grid">
+      <div class="card placeholder">[PROVA SOCIAL: inserir depoimento real com nome, cargo e empresa]</div>
+      <div class="card placeholder">[PROVA SOCIAL: inserir número real, ex.: conversas atendidas por mês]</div>
+      <div class="card placeholder">[PROVA SOCIAL: inserir logo de cliente com autorização]</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CAPTURA (conta grátis) -->
+<section id="captura">
+  <div class="container" style="max-width:520px;">
+    <h2>Crie sua conta grátis</h2>
+    <p class="lead">Configure o primeiro agente em poucos minutos.</p>
+    <form action="[WEBHOOK_OU_URL_DO_CRM]" method="POST">
+      <input class="field" type="text" name="nome" placeholder="Seu nome" required>
+      <input class="field" type="email" name="email" placeholder="Seu melhor e-mail" required>
+      <input class="field" type="tel" name="whatsapp" placeholder="WhatsApp da empresa">
+      <input type="hidden" name="utm_source" id="utm_source">
+      <button class="btn" type="submit" style="width:100%;">Criar conta grátis</button>
+      <label class="consent">
+        <input type="checkbox" required>
+        <span>Concordo em receber comunicações e li a <a href="[LINK_POLITICA_PRIVACIDADE]">política de privacidade</a>, conforme a LGPD.</span>
+      </label>
+    </form>
+  </div>
+</section>
+
+<!-- 9. FAQ (respostas extraídas da página de origem) -->
+<section>
+  <div class="container faq" style="max-width:760px;">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como conecto o WhatsApp da minha empresa?</summary><p>Pela API oficial do WhatsApp Business (Meta Cloud API), informando o Phone Number ID e o token. QR Code é alternativa.</p></details>
+    <details><summary>O agente vai soar como robô?</summary><p>Ele responde com base no contexto da conversa e nos seus documentos, sem repetir saudações em todas as mensagens.</p></details>
+    <details><summary>O que acontece quando os créditos do mês acabam?</summary><p>Você compra créditos avulsos pelo painel. Eles não expiram.</p></details>
+    <details><summary>Tem fidelidade?</summary><p>Não no mensal, que pode ser cancelado quando quiser. No anual, cada mensalidade sai 20% mais barata.</p></details>
+  </div>
+</section>
+
+<!-- 10. CTA FINAL -->
+<section style="text-align:center;background:var(--dark);color:#fff;">
+  <div class="container">
+    <h2 style="color:#fff;">Hoje à noite, quando você fechar, alguém continua respondendo</h2>
+    <p class="lead" style="color:#cbd5e1;">Crie a conta, conecte o número e configure o primeiro agente.</p>
+    <a class="btn" href="#captura">Criar conta grátis</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Página de demonstração gerada a partir de https://aitozap.com.br/ · Marca e dados da empresa Agente7 Cognitive Technologies Ltda. · <a href="https://aitozap.com.br/privacidade">Privacidade</a></p>
+  </div>
+</footer>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  document.getElementById('utm_source').value = params.get('utm_source') || '';
+
+  const slider = document.getElementById('conv');
+  const label = document.getElementById('conv-label');
+  const costEl = document.getElementById('cost-team');
+  const planEl = document.getElementById('plan-rec');
+  const fmt = n => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+
+  function update() {
+    const perDay = Number(slider.value);
+    const perMonth = perDay * 30;
+    const attendants = Math.max(1, Math.ceil(perMonth / 800));
+    label.textContent = perDay + ' conversas por dia';
+    costEl.textContent = fmt(attendants * 3200) + '/mês';
+    planEl.textContent = perMonth <= 1800 ? 'Starter, R$ 149' : perMonth <= 4400 ? 'Pro Multi-Agentes, R$ 349' : perMonth <= 11000 ? 'Scale, R$ 899' : 'Sob consulta';
+  }
+  slider.addEventListener('input', update);
+  update();
+</script>
+</body>
+</html>
